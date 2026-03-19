@@ -1,0 +1,38 @@
+{
+  "name": "nest-grpc-basic-q",
+  "version": "1.0.0",
+  "private": true,
+  "contributors": [
+    {
+      "name": "Leo Zhang",
+      "email": "balabagi2012@gmail.com"
+    }
+  ],
+  "scripts": {
+    "build": "nest build grpc-server && nest build grpc-client",
+    "start:server": "node dist/grpc-server/src/main.js",
+    "start:client": "node dist/grpc-client/src/main.js",
+    "start:server:dev": "ts-node apps/grpc-server/src/main.ts",
+    "start:client:dev": "ts-node apps/grpc-client/src/main.ts",
+    "start:all": "concurrently \"pnpm start:server\" \"pnpm start:client\"",
+    "start:all:dev": "concurrently \"pnpm start:server:dev\" \"pnpm start:client:dev\"",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.3.0",
+    "@nestjs/core": "^10.3.0",
+    "@nestjs/microservices": "^10.3.0",
+    "@nestjs/platform-express": "^10.3.0",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.3.0",
+    "@nestjs/schematics": "^10.0.0",
+    "@nestjs/testing": "^10.3.0",
+    "@types/node": "^20.11.0",
+    "concurrently": "^8.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}

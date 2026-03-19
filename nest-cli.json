@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/@nestjs/cli/lib/config/schema.json",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps",
+  "compilerOptions": {
+    "tsConfigPath": "tsconfig.build.json"
+  },
+  "projects": {
+    "grpc-server": {
+      "type": "application",
+      "root": "apps/grpc-server",
+      "entryFile": "main",
+      "sourceRoot": "apps/grpc-server/src",
+      "compilerOptions": {
+        "outputPath": "dist/grpc-server/src"
+      }
+    },
+    "grpc-client": {
+      "type": "application",
+      "root": "apps/grpc-client",
+      "entryFile": "main",
+      "sourceRoot": "apps/grpc-client/src",
+      "compilerOptions": {
+        "outputPath": "dist/grpc-client/src"
+      }
+    }
+  }
+}

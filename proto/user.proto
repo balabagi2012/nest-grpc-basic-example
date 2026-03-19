@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package user;
+
+// UserService defines user-related RPC methods
+service UserService {
+  // Unary RPC: get a single user by ID
+  rpc GetUser (GetUserRequest) returns (UserResponse);
+}
+
+// Request message for GetUser
+message GetUserRequest {
+  string id = 1; // Unique user identifier
+}
+
+// Response message for GetUser
+message UserResponse {
+  string id = 1;       // Unique user identifier
+  string name = 2;     // Full name
+  string email = 3;    // Email address
+}
